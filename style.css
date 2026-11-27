@@ -1,0 +1,11 @@
+:root{--bg:#e6edf3;--card:#fffefa;--ink:#1d2733;--mut:#79879a;--line:#cdd8e3;--a:#2f6f4f;--rule:#d7e3ef;--hl:#fff1a8}
+[data-theme=dark]{--bg:#12231a;--card:#1a3325;--ink:#f1f5ee;--mut:#98b3a2;--line:#2c4d39;--a:#9be3b4;--rule:#244533;--hl:#5b5a1d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Karla,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 32px}.logo{font:700 32px Caveat;letter-spacing:.01em}.logo b{color:var(--a)}
+button,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 14px}button{cursor:pointer}button:hover{border-color:var(--a)}#theme{width:38px;height:38px;padding:0;font-size:20px;line-height:1}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;max-width:960px;margin:auto;padding:0 32px 32px;align-items:start}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.stats span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:3px 14px;font-size:13px;color:var(--mut)}.stats b{color:var(--ink);font-weight:700}
+.card{background:var(--card) repeating-linear-gradient(transparent 0 35px,var(--rule) 35px 36px);border:1px solid var(--line);border-radius:6px;min-height:260px;padding:30px 36px;font:700 40px/36px Caveat;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;box-shadow:0 14px 28px -18px rgba(20,40,60,.4);outline:none}.card small{font:500 12px Karla;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}.card .back{background:var(--hl);padding:0 10px;border-radius:4px;margin-top:6px}.card .hint{font:400 13px Karla;color:var(--mut);margin-top:22px}
+.btns{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}.btns button{display:flex;flex-direction:column;align-items:center;padding:10px 4px;font-weight:700}.btns small{font-weight:400;color:var(--mut);font-size:12px}
+h2{margin:0 0 10px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}textarea{width:100%;font:13.5px/1.6 ui-monospace,monospace;resize:vertical;margin-bottom:10px}.note{font-size:13px;color:var(--mut);margin:10px 0 0}
+@media(max-width:800px){main{grid-template-columns:1fr;padding:0 14px}.card{font-size:30px}}

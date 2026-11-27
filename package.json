@@ -1,0 +1,1 @@
+{ "name": "recallbox", "version": "1.0.0", "description": "Flashcards with spaced repetition: the SM-2 scheduler, plain text decks, a due queue and saved progress.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8809" }, "license": "MIT" }
